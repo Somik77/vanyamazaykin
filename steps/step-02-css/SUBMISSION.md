@@ -4,7 +4,7 @@
 > Без отчёта шаг не принимается.
 
 - **Ссылка на Pages:** https://somik77.github.io/vanyamazaykin/
-- **Ссылка на папку шага в репозитории:** 
+- **Ссылка на папку шага в репозитории:** https://github.com/Somik77/vanyamazaykin/tree/main/steps/step-02-css
 - **Автопроверка:** N / M (прогнал check.html, число честное)
 
 ## Что сделано
